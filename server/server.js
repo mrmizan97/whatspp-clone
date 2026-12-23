@@ -11,6 +11,7 @@ import authRoutes from './routes/authRoutes.js';
 import groupRoutes from './routes/groupRoutes.js';
 import messageRoutes from './routes/messageRoutes.js';
 import oauthRoutes from './routes/oauthRoutes.js';
+import exportRoutes from './routes/exportRoutes.js';
 import groupService from './services/groupService.js';
 
 const app = express();
@@ -69,6 +70,8 @@ app.use('/api/auth/oauth', oauthRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/auth', groupRoutes);
 app.use('/api/auth', messageRoutes);
+// Exports run in the queue worker (worker.js), not in this process.
+app.use('/api/exports', exportRoutes);
 
 
 // Database tables managed by migrations — run: npx sequelize-cli db:migrate
