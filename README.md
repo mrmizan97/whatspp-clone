@@ -93,8 +93,8 @@ The Next.js client talks to one Express server over REST and Socket.IO. The serv
 **1. Install**
 
 ```bash
-git clone https://github.com/mrmizan97/simple-chating-app.git
-cd simple-chating-app
+git clone https://github.com/mrmizan97/whatspp-clone.git
+cd whatspp-clone
 npm install
 cd server
 npm install
